@@ -88,6 +88,7 @@ class EventBase(BaseModel):
     time: str
     location: str
     capacity: int
+    rules: Optional[str] = None
     image_url: Optional[str] = None
 
 class EventCreate(EventBase):
