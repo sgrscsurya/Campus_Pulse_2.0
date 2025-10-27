@@ -27,6 +27,7 @@ const CreateEventPage = () => {
     time: '',
     location: '',
     capacity: '',
+    rules: '',
     image_url: ''
   });
   const [loading, setLoading] = useState(false);
